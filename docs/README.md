@@ -1,28 +1,22 @@
 # Project Documentation
 
-This folder is the source of truth for project decisions, methods, results, and handoffs. Update the relevant document as each task progresses; include dates, authors/team member numbers, evidence, and links to notebooks or commits where useful.
+This folder contains the project's shared documentation. Update the relevant section as work progresses; do not record unverified results.
 
 ## Documentation index
 
 | File | Purpose |
 |---|---|
-| [project_plan.md](project_plan.md) | Scope, workflow, four-day execution plan, and milestones |
-| [team_responsibilities.md](team_responsibilities.md) | Six-member ownership and handoff expectations |
-| [meeting_notes.md](meeting_notes.md) | Meeting notes, decisions, and action items |
-| [data_documentation.md](data_documentation.md) | BTS source, period, extraction, schema, and limitations |
-| [data_cleaning_log.md](data_cleaning_log.md) | Cleaning decisions, before/after checks, and rationale |
-| [eda_findings.md](eda_findings.md) | EDA questions, charts, and evidence-based findings |
-| [spark_sql_analysis.md](spark_sql_analysis.md) | Spark SQL questions, queries, and outputs |
-| [feature_engineering.md](feature_engineering.md) | Target, features, availability, and transformations |
-| [model_documentation.md](model_documentation.md) | Model pipeline, algorithms, parameters, and reproducibility |
-| [model_evaluation.md](model_evaluation.md) | Evaluation protocol, metrics, comparisons, and limitations |
-| [dashboard_documentation.md](dashboard_documentation.md) | Power BI pages, measures, filters, and data sources |
-| [final_report.md](final_report.md) | Final report outline and submission checklist |
+| [01_Project_Overview.md](01_Project_Overview.md) | Business problem, objectives, workflow, scope, technology stack, and milestones |
+| [02_Dataset_Documentation.md](02_Dataset_Documentation.md) | BTS source, selected period, data profile, data dictionary, target definition, and limitations |
+| [03_Data_Preprocessing.md](03_Data_Preprocessing.md) | Initial EDA, PySpark cleaning decisions, validation, and cleaned-data handoff |
+| [04_Analysis_and_Modeling.md](04_Analysis_and_Modeling.md) | Spark SQL analysis, feature engineering, Spark ML development, and reproducibility |
+| [05_Team_and_Workflow.md](05_Team_and_Workflow.md) | Six-member responsibilities, dependencies, handoffs, and important decisions |
+| [06_Results_and_Conclusions.md](06_Results_and_Conclusions.md) | Model evaluation, analysis results, Power BI, limitations, and final conclusions |
 
 ## Documentation rules
 
-1. Do not invent results. Mark unfinished items as **Pending**.
-2. Record why a cleaning, feature, or modeling decision was made.
-3. Record the dataset version/period and the notebook or commit that produced each result.
-4. Keep raw data and credentials out of Git.
-5. Use consistent column names and date/time definitions across notebooks and dashboard.
+1. Mark unfinished items as **Pending**; never invent results or metrics.
+2. Record the reason and evidence for important data, feature, and modeling decisions.
+3. Link relevant notebooks, outputs, and commits when available.
+4. Keep raw datasets, credentials, and private information out of Git.
+5. Keep column names, date/time definitions, and metric denominators consistent across notebooks and the dashboard.
