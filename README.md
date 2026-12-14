@@ -27,7 +27,7 @@ The exact target definition must be verified against the selected BTS dataset an
 
 **Planned source:** U.S. Bureau of Transportation Statistics (BTS).
 
-The selected data period, download link, license/terms, columns, and extraction method will be recorded in [dataset documentation](docs/02_Dataset_Documentation.md). Dataset files are not committed to this repository by default; see `.gitignore` and `data/README.md`.
+The selected data period, download link, license/terms, columns, and extraction method will be recorded in [dataset documentation](docs/02_Dataset_Documentation.md). See [data/README.md](data/README.md) for data storage rules.
 
 ## 4. Workflow
 
@@ -54,7 +54,7 @@ Initial EDA is used to understand raw data. Final analytical findings should be 
 - Power BI
 - Git and GitHub
 
-See [requirements.txt](requirements.txt) for the Python environment dependencies.
+The exact software versions and Python dependencies will be recorded when the execution environment is selected.
 
 ## 6. Team Responsibilities
 
@@ -74,9 +74,11 @@ Names and individual contributions will be added when confirmed by the team. See
 ```text
 Flight-Delay-Prediction/
 ├── data/
+│   ├── README.md
 │   ├── raw/
 │   └── processed/
 ├── notebooks/
+│   └── README.md
 ├── docs/
 │   ├── 01_Project_Overview.md
 │   ├── 02_Dataset_Documentation.md
@@ -85,11 +87,12 @@ Flight-Delay-Prediction/
 │   ├── 05_Team_and_Workflow.md
 │   └── 06_Results_and_Conclusions.md
 ├── power_bi/
+│   └── README.md
 ├── models/
+│   └── README.md
 ├── reports/
-├── .gitignore
-├── README.md
-└── requirements.txt
+│   └── README.md
+└── README.md
 ```
 
 See [docs/README.md](docs/README.md) for the documentation index.
@@ -120,4 +123,4 @@ See [docs/README.md](docs/README.md) for the documentation index.
 
 ## 10. Project Status
 
-This repository currently contains the project scaffold and documentation templates. Implementation results, dataset details, team names, and measured model performance will be added as the work progresses. No results or model metrics are assumed in advance.
+The repository currently contains the project structure and documentation templates. Dataset details, implementation results, team names, and measured model performance will be added as the work progresses. No results or model metrics are assumed in advance.
