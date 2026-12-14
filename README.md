@@ -2,7 +2,7 @@
 
 ## Big Data Project
 
-A Big Data project focused on analyzing historical flight departure delays and predicting whether a flight will depart 15 minutes or more behind schedule. The project follows the instructor's workflow and uses Apache Spark, PySpark, Spark SQL, Spark ML, and Power BI.
+A Big Data project focused on analyzing historical flight departure delays and predicting whether an eligible flight will depart 15 minutes or more behind schedule. The project follows the instructor's workflow and uses Apache Spark, PySpark, Spark SQL, Spark ML, and Power BI.
 
 ## 1. Business Problem
 
@@ -27,7 +27,7 @@ The exact target definition must be verified against the selected BTS dataset an
 
 **Planned source:** U.S. Bureau of Transportation Statistics (BTS).
 
-The selected data period, download link, license/terms, columns, and extraction method will be recorded in [data documentation](docs/data_documentation.md). Dataset files are not committed to this repository by default; see `.gitignore` and `data/README.md`.
+The selected data period, download link, license/terms, columns, and extraction method will be recorded in [dataset documentation](docs/02_Dataset_Documentation.md). Dataset files are not committed to this repository by default; see `.gitignore` and `data/README.md`.
 
 ## 4. Workflow
 
@@ -67,7 +67,7 @@ See [requirements.txt](requirements.txt) for the Python environment dependencies
 | Member 5 | Model evaluation, interpretation, and recommendations |
 | Member 6 | Power BI dashboard and final integration |
 
-Names and individual contributions will be added when confirmed by the team. See [team responsibilities](docs/team_responsibilities.md).
+Names and individual contributions will be added when confirmed by the team. See [team and workflow](docs/05_Team_and_Workflow.md).
 
 ## 7. Repository Structure
 
@@ -78,6 +78,12 @@ Flight-Delay-Prediction/
 │   └── processed/
 ├── notebooks/
 ├── docs/
+│   ├── 01_Project_Overview.md
+│   ├── 02_Dataset_Documentation.md
+│   ├── 03_Data_Preprocessing.md
+│   ├── 04_Analysis_and_Modeling.md
+│   ├── 05_Team_and_Workflow.md
+│   └── 06_Results_and_Conclusions.md
 ├── power_bi/
 ├── models/
 ├── reports/
@@ -86,7 +92,7 @@ Flight-Delay-Prediction/
 └── requirements.txt
 ```
 
-Detailed documentation files are listed in [docs/README.md](docs/README.md).
+See [docs/README.md](docs/README.md) for the documentation index.
 
 ## 8. Modeling and Data Quality Notes
 
